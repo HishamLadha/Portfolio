@@ -52,16 +52,9 @@ export const projects: Project[] = [
     {
         title: "Scoper.fyi",
         description: "A simplified version of levels.fyi for Canadian internships.",
-        tech: ["TypeScript", "Next.js", "Python"],
+        tech: ["TypeScript", "Next.js", "Python", "FastAPI"],
         link: "https://scoper.fyi",
         logo: "/scoper-logo.svg",
-    },
-    {
-        title: "Low level PCAP Parser",
-        description: "A tool for raw PCAP analysis, extracting metrics and identifying scanning patterns.",
-        tech: ["Python"],
-        link: "#",
-        logo: "https://fileinfo.com/img/icons/files/256/pcap-1265.png",
     },
     {
         title: "Phoenix",
@@ -69,6 +62,20 @@ export const projects: Project[] = [
         tech: ["React.js", "Python", "Nmap", "Metasploit"],
         link: "https://devpost.com/software/phoenix-ub8lzo",
         logo: "/pheonix.png",
+    },
+    {
+        title: "Moodle Vulnerability Scanner",
+        description: "A program that scans for public instances vulnerable to any moodle exploit (found 50+ instances vulnerable to CVE-2025-26529)",
+        tech: ["Python", "Web Scraping"],
+        link: "#",
+        logo: "/moodle_logo.png",
+    },
+    {
+        title: "Low level PCAP Parser",
+        description: "A tool for raw PCAP analysis, extracting metrics and identifying scanning patterns.",
+        tech: ["Python"],
+        link: "#",
+        logo: "https://fileinfo.com/img/icons/files/256/pcap-1265.png",
     },
 ]
 
