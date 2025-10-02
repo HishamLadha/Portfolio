@@ -51,15 +51,6 @@ export const Profile = () => {
                     <div className="flex flex-row gap-1 w-full">
                         <Button className="mt-4 w-full" asChild>
                             <Link
-                                href={CONFIG.resumeUrl}
-                                target="_blank"
-                                className="font-semibold uppercase"
-                            >
-                                Resume
-                            </Link>
-                        </Button>
-                        <Button className="mt-4 w-full" asChild>
-                            <Link
                                 href={CONFIG.blogUrl}
                                 target="_blank"
                                 className="font-semibold uppercase"
