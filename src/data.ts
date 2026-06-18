@@ -71,7 +71,7 @@ export const projects: Project[] = [
         title: "Scoper.fyi",
         description: "A simplified version of levels.fyi for Canadian internships.",
         tech: ["TypeScript", "Next.js", "Python", "FastAPI"],
-        link: "https://scoper.fyi",
+        link: "https://github.com/HishamLadha/Canadian-Internship-Salaries",
         logo: "/scoper-logo.svg",
     },
     {
