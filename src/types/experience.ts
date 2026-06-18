@@ -3,8 +3,9 @@ export interface Experience {
     company: string;
     logo: string;
     duration: string;
-    description: string;
+    description: string[];
     link?: string;
+    links?: { label: string; url: string }[];
     images?: string[]
 }
 

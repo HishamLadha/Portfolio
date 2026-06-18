@@ -1,6 +1,7 @@
 import Image from "next/image";
+import Link from "next/link";
 
-import { CalendarDays } from "lucide-react";
+import { CalendarDays, ExternalLink } from "lucide-react";
 
 import { Card, CardContent } from "@/components/ui/card";
 
@@ -37,7 +38,26 @@ export const Experience = () => {
                                     <CalendarDays className="size-3 mr-2"/>
                                     {exp.duration}
                                 </p>
-                                <p className="text-sm mt-2">{exp.description}</p>
+                                <ul className="text-sm mt-2 list-disc pl-5 space-y-1">
+                                    {exp.description.map((point, j) => (
+                                        <li key={j}>{point}</li>
+                                    ))}
+                                </ul>
+                                {exp.links && exp.links.length > 0 && (
+                                    <div className="flex flex-row flex-wrap gap-3 mt-3">
+                                        {exp.links.map((l, k) => (
+                                            <Link
+                                                key={k}
+                                                href={l.url}
+                                                target="_blank"
+                                                className="inline-flex items-center gap-1 text-xs text-muted-foreground hover:text-primary transition-colors duration-200"
+                                            >
+                                                {l.label}
+                                                <ExternalLink className="size-3" />
+                                            </Link>
+                                        ))}
+                                    </div>
+                                )}
                                 {/* { exp.images && (
                                 <ExpImages
                                     role={exp.role}

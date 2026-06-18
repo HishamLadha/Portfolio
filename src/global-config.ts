@@ -28,9 +28,9 @@ export type ConfigValue = {
 
 export const CONFIG: ConfigValue = {
   profileName: 'Hisham Ladha',
-  profileDescription: "Computer Science Student at Concordia University.",
+  profileDescription: "Software Developer at Electric Mind building enterprise AI products.",
   profileImage: '/profile-photo.jpeg',
-  about: "I love to have fun by building and breaking code. Either by bringing ideas to life through full-stack apps or breaking them doing CTF's.",
+  about: "Currently building enterprise AI products at Electric Mind. I'm drawn to the frontier of what technology can achieve and how I can leverage it to solve seemingly impossible challenges.",
   icon: '/web-avatar.svg',
   noIndex: false,
   websiteUrl: 'https://www.hishamladha.com',

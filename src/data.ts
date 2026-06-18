@@ -2,12 +2,33 @@ import {Experience, Profile, Project} from "@/types";
 
 export const experiences: Experience[] = [
     {
+        role: "Software Developer",
+        company: "Electric Mind",
+        logo: "/electricmind-logo.png",
+        duration: "Nov 2025 - Present",
+        description: [
+            "Building an AI-powered internal relationship assistant for use by partners and directors.",
+            "Developing a regulatory controls mapping AI application for a large fintech.",
+            "Creating the wiki for the largest Canadian wealth platform rebuild.",
+            "Leading the hiring for engineering associates.",
+        ],
+        images: [],
+    },
+    {
         role: "Software Developer Intern",
         company: "Royal Bank of Canada (Amplify)",
         logo: "https://cdn.worldvectorlogo.com/logos/rbc-shield.svg",
         duration: "May 2024 - Aug 2024",
-        description: "Built a patent-pending LLM simulation & rules engine serving institutional clients for RBC Capital Markets.",
+        description: [
+            "Invented two patent-pending solutions for RBC Capital Markets.",
+            "Built a multi-agent LLM digital twin simulating the sales process and client interactions.",
+            "Built a modular rules engine that parses, calculates and outputs document requirements for clients.",
+        ],
         link: "https://www.linkedin.com/feed/update/urn:li:activity:7239290677065342976/",
+        links: [
+            { label: "US20260057331A1", url: "https://patents.google.com/patent/US20260057331A1/en" },
+            { label: "US20260057441A1", url: "https://patents.google.com/patent/US20260057441A1/en" },
+        ],
         images: [],
     },
     {
@@ -15,11 +36,13 @@ export const experiences: Experience[] = [
         company: "Royal Bank of Canada",
         logo: "https://cdn.worldvectorlogo.com/logos/rbc-shield.svg",
         duration: "Jan 2024 - Apr 2024",
-        description: " Developed frontend online banking features for projects including International Money Transfer and Add Bill Payee.",
+        description: [
+            "Built frontend online banking features for projects including International Money Transfer and Bill Payment.",
+        ],
         link: "https://www.linkedin.com/feed/update/urn:li:activity:7239290677065342976/",
         images: [],
     },
-    
+
 ]
 
 const socials = [
@@ -32,18 +55,13 @@ const socials = [
         name: "LinkedIn",
         link: "https://www.linkedin.com/in/HishamLadha",
         icon: "linkedin"
-    },
-    {
-        name: "Calendar",
-        link: "https://cal.com/hisham-ladha",
-        icon: "calendar"
     }
 ]
 
 export const profile: Profile = {
     name: "Hisham Ladha",
-    title: "",
-    about: "Computer Science at Concordia University",
+    title: "Software Developer at Electric Mind",
+    about: "",
     contactUrl: "https://cal.com/hisham-ladha",
     socials: socials
 }
@@ -80,4 +98,4 @@ export const projects: Project[] = [
 ]
 
 
-export const skills = ["TS/JS", "Python", "Java", "C++", "Next.js", "Angular.js", "MongoDB", "SQL", "Git", "Docker"]
+export const skills = ["TS/JS", "Python", "Java", "C++", "Next.js", "LLMs", "RAG", "MCP", "Git"]
